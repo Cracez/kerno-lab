@@ -1152,3 +1152,195 @@ button {
     order: -1;
   }
 }
+
+/* =========================================================
+   MICRO-INTERACCIONES Y ANIMACIONES (KERNO LAB MOTION)
+   ========================================================= */
+
+/* Header con sombra dinámica al hacer scroll */
+.site-header {
+  transition: background-color 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.site-header.is-scrolled {
+  background-color: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.08);
+}
+
+/* Enlace activo del navbar con indicador inferior */
+.nav-link {
+  position: relative;
+  padding-block: 4px;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent-primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.nav-link.is-active {
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+/* Hover táctil en tarjetas de selección, servicios y proceso */
+.selector-card {
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 180ms ease;
+}
+
+.selector-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px -4px rgba(15, 23, 42, 0.07);
+}
+
+.selector-card.is-selected {
+  box-shadow: 0 0 0 1px var(--border-active), 0 6px 16px -4px rgba(29, 78, 216, 0.14);
+}
+
+.service-card,
+.process-card {
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease,
+    box-shadow 240ms ease;
+}
+
+.service-card:hover,
+.process-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-default);
+  box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.1);
+}
+
+.service-card .icon-box,
+.process-card .step-badge {
+  transition: background-color 220ms ease, color 220ms ease, transform 220ms ease;
+}
+
+.service-card:hover .icon-box,
+.process-card:hover .step-badge {
+  background-color: var(--accent-primary);
+  color: #FFFFFF;
+  transform: scale(1.05);
+}
+
+/* Pulso de actualización en la ficha del simulador */
+@keyframes diagPulse {
+  0% {
+    opacity: 0.45;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-card.is-updating .result-body {
+  animation: diagPulse 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Indicador vivo en el Hero (Taller operativo) */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-pill::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--status-ok-text);
+  animation: liveDot 2.2s infinite ease-in-out;
+}
+
+@keyframes liveDot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.82);
+  }
+}
+
+/* Animación de entrada del modal <dialog> */
+.modal[open] {
+  animation: modalEnter 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal[open]::backdrop {
+  animation: backdropFade 220ms ease;
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes backdropFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Scroll Reveal (elementos que aparecen al bajar) */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 520ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Respetar preferencia del sistema operativo si el usuario desactiva animaciones */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+  }
+}

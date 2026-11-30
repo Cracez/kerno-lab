@@ -428,3 +428,84 @@ document.querySelectorAll('a[href="#top"]').forEach((link) => {
     }
   });
 });
+
+/* =========================================================
+   CONTROLADOR DE INTERACCIONES Y SCROLL MOTION
+   ========================================================= */
+
+// 1. Pulso visual en la tarjeta de resultado al cambiar parámetros del simulador
+const resultCardEl = document.querySelector('.result-card');
+dom.selectorCards.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    if (!resultCardEl) return;
+    resultCardEl.classList.remove('is-updating');
+    void resultCardEl.offsetWidth; // Reinicia el reflow para volver a disparar la animación
+    resultCardEl.classList.add('is-updating');
+  });
+});
+
+// 2. Sombra dinámica en el header al hacer scroll
+const siteHeader = document.querySelector('.site-header');
+function handleHeaderScroll() {
+  if (!siteHeader) return;
+  siteHeader.classList.toggle('is-scrolled', window.scrollY > 16);
+}
+window.addEventListener('scroll', handleHeaderScroll, { passive: true });
+handleHeaderScroll();
+
+// 3. Aparición escalonada (Scroll Reveal) para secciones, tarjetas y FAQs
+const revealTargets = document.querySelectorAll(
+  '.section-header, .service-card, .process-card, .faq-item'
+);
+
+revealTargets.forEach((el, index) => {
+  el.classList.add('reveal-item');
+  // Escalonado sutil dentro de grupos de tarjetas
+  if (el.classList.contains('service-card') || el.classList.contains('process-card')) {
+    const siblingIndex = Array.from(el.parentElement.children).indexOf(el);
+    el.style.setProperty('--reveal-delay', `${siblingIndex * 70}ms`);
+  }
+});
+
+const revealObserver = new IntersectionObserver(
+  (entries, observer) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      observer.unobserve(entry.target);
+    });
+  },
+  { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+);
+
+revealTargets.forEach((el) => revealObserver.observe(el));
+
+// 4. ScrollSpy: marca el enlace activo en el navbar según la sección visible
+const sections = document.querySelectorAll('main section[id]');
+const navLinks = document.querySelectorAll('.nav-list .nav-link');
+
+function updateActiveNavLink() {
+  if (window.scrollY < 120) {
+    navLinks.forEach((link) => link.classList.remove('is-active'));
+    return;
+  }
+
+  let currentId = '';
+  const triggerLine = window.scrollY + 140;
+
+  sections.forEach((sec) => {
+    if (sec.offsetTop <= triggerLine) {
+      currentId = sec.getAttribute('id');
+    }
+  });
+
+  navLinks.forEach((link) => {
+    const isMatch = currentId && link.getAttribute('href') === `#${currentId}`;
+    link.classList.toggle('is-active', Boolean(isMatch));
+  });
+}
+
+window.addEventListener('scroll', updateActiveNavLink, { passive: true });
+updateActiveNavLink();
+
+sections.forEach((sec) => sectionObserver.observe(sec));
