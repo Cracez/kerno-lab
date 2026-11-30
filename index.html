@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kerno Lab | Diagnóstico Técnico y Mantención de Notebooks y PC en Santiago</title>
+    <meta name="description"
+        content="Laboratorio de diagnóstico, mantención térmica, optimización de sistema, upgrades SSD/RAM y armado de PC en Santiago. Simula tiempos y costos referenciales al instante." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://kernolab.cl/" />
+
+    <!-- Faviocn Dinámico SVG -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <!-- Fallback para navegadores muy antiguos (opcional, usar un .ico tradicional) -->
+  <link rel="alternate icon" type="image/x-icon" href="assets/favicon.ico" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:title" content="Kerno Lab | Diagnóstico y Mantención Técnica de PC" />
+    <meta property="og:description"
+        content="Revisión térmica, upgrades SSD/RAM y armado de PC con estimación inmediata de tiempos y costos antes de ingresar tu equipo." />
+    <meta property="og:url" content="https://kernolab.cl/" />
+
+    <!-- Tipografías: Inter + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Datos Estructurados Schema.org -->
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "name": "Kerno Lab",
+        "description": "Laboratorio de diagnóstico, mantención térmica, optimización de sistema, upgrades SSD/RAM y armado de PC en Santiago.",
+        "areaServed": {
+          "@type": "City",
+          "name": "Santiago"
+        },
+        "priceRange": "$$"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Debo respaldar mis archivos antes de llevar el equipo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, siempre recomendamos respaldar información crítica antes de cualquier intervención de sistema o cambio de unidad. Si necesitas apoyo con el respaldo previo, indícalo al solicitar tu revisión."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo funciona la garantía en servicios y componentes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Todos nuestros servicios cuentan con garantía escrita de 90 días sobre la mano de obra realizada. Los componentes nuevos (SSD, RAM, pastas o ventiladores) conservan además su garantía oficial de fabricante."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto demora el diagnóstico inicial de un notebook o PC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La evaluación física y de temperaturas tarda entre 24 y 48 horas hábiles. Si eliges la opción de prioridad rápida, entregamos el informe técnico el mismo día hábil."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <!-- NAVBAR -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Kerno Lab Inicio">
+                <!-- <span class="brand-mark" aria-hidden="true"></span> -->
+                <span class="brand-wordmark">KERNO LAB</span>
+            </a>
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav"
+                aria-label="Abrir menú de navegación">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav" aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="#simulador" class="nav-link">Simulador</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#proceso" class="nav-link">Proceso</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                </ul>
+                <a href="#simulador" class="btn btn-primary btn-sm nav-cta">Diagnosticar equipo</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- HERO -->
+        <section class="hero section">
+            <div class="container grid-12 hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">DIAGNÓSTICO Y MANTENCIÓN · NOTEBOOKS Y PC</p>
+                    <h1 class="hero-title">Diagnóstico claro y mantención técnica para tu equipo</h1>
+                    <p class="hero-lead">
+                        Revisión térmica, optimización de sistema, upgrades SSD/RAM y armado de PC con estimación
+                        inmediata de tiempos y costos antes de ingresar.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#simulador" class="btn btn-primary">Simular diagnóstico</a>
+                        <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
+                    </div>
+
+                    <p class="hero-trust">
+                        <span>Presupuesto transparente</span>
+                        <span aria-hidden="true">·</span>
+                        <span>Respaldo de datos</span>
+                        <span aria-hidden="true">·</span>
+                        <span>Garantía de servicio</span>
+                    </p>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-card">
+                        <div class="hero-card-header">
+                            <span class="mono-tag">LAB-TELEMETRY // 01</span>
+                            <span class="status-pill">Taller operativo</span>
+                        </div>
+
+                        <!-- Esquema técnico SVG limpio mientras integras fotografía final -->
+                        <div class="hero-hardware-stage">
+                            <img src="assets/hero-cpu.webp"
+                                alt="Procesador y arquitectura de placa base para diagnóstico técnico de hardware"
+                                class="hero-photo" width="960" height="640" loading="eager" fetchpriority="high" />
+                        </div>
+
+                        <!-- <div class="hero-metrics">
+                            <div class="metric-mini">
+                                <span class="metric-mini-label">DIAGNÓSTICO BASE</span>
+                                <span class="metric-mini-value">24 – 48 hrs</span>
+                            </div>
+                            <div class="metric-mini">
+                                <span class="metric-mini-label">TEST DE ESTRÉS</span>
+                                <span class="metric-mini-value">OCCT · Cinebench</span>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SIMULADOR DE DIAGNÓSTICO -->
+        <section class="section" id="simulador">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">SIMULADOR DE DIAGNÓSTICO</p>
+                    <h2 class="section-title">Estima tiempo y servicio según tu equipo</h2>
+                    <p class="section-lead">
+                        Selecciona el tipo de equipo, el problema principal y el nivel de uso para generar una ficha
+                        técnica orientativa al instante.
+                    </p>
+                </div>
+
+                <div class="grid-12 simulator-grid">
+                    <!-- Controles (Cols 1-7) -->
+                    <div class="simulator-controls">
+                        <!-- Paso 01 -->
+                        <fieldset class="control-group">
+                            <legend class="control-label">
+                                <span class="step-num">01 ·</span> TIPO DE EQUIPO
+                            </legend>
+                            <div class="selector-row selector-row-2" role="radiogroup" aria-label="Tipo de equipo">
+                                <button type="button" class="selector-card is-selected" data-group="equipo"
+                                    data-value="notebook" aria-pressed="true">
+                                    <span class="selector-title">Notebook</span>
+                                </button>
+                                <button type="button" class="selector-card" data-group="equipo" data-value="desktop"
+                                    aria-pressed="false">
+                                    <span class="selector-title">PC de escritorio</span>
+                                </button>
+                            </div>
+                        </fieldset>
+
+                        <!-- Paso 02 -->
+                        <fieldset class="control-group">
+                            <legend class="control-label">
+                                <span class="step-num">02 ·</span> SÍNTOMA O SERVICIO PRINCIPAL
+                            </legend>
+                            <div class="selector-grid-2x2" role="radiogroup" aria-label="Síntoma o servicio principal">
+                                <button type="button" class="selector-card" data-group="servicio"
+                                    data-value="optimizacion" aria-pressed="false">
+                                    <span class="selector-title">Equipo lento</span>
+                                    <span class="selector-desc">Optimización y arranque rápido</span>
+                                </button>
+                                <button type="button" class="selector-card is-selected" data-group="servicio"
+                                    data-value="termica" aria-pressed="true">
+                                    <span class="selector-title">Sobrecalentamiento</span>
+                                    <span class="selector-desc">Limpieza y pasta térmica</span>
+                                </button>
+                                <button type="button" class="selector-card" data-group="servicio" data-value="upgrade"
+                                    aria-pressed="false">
+                                    <span class="selector-title">Upgrade SSD/RAM</span>
+                                    <span class="selector-desc">Compatibilidad y clonación</span>
+                                </button>
+                                <button type="button" class="selector-card" data-group="servicio" data-value="armado"
+                                    aria-pressed="false">
+                                    <span class="selector-title">Armado PC</span>
+                                    <span class="selector-desc">Montaje, BIOS y estrés</span>
+                                </button>
+                            </div>
+                        </fieldset>
+
+                        <!-- Paso 03 -->
+                        <fieldset class="control-group">
+                            <legend class="control-label">
+                                <span class="step-num">03 ·</span> ESCENARIO O PRIORIDAD
+                            </legend>
+                            <div class="selector-row selector-row-3" role="radiogroup"
+                                aria-label="Escenario o prioridad">
+                                <button type="button" class="selector-card is-selected" data-group="escenario"
+                                    data-value="estandar" aria-pressed="true">
+                                    <span class="selector-title">Uso estándar</span>
+                                </button>
+                                <button type="button" class="selector-card" data-group="escenario" data-value="gaming"
+                                    aria-pressed="false">
+                                    <span class="selector-title">Alta carga</span>
+                                </button>
+                                <button type="button" class="selector-card" data-group="escenario" data-value="urgente"
+                                    aria-pressed="false">
+                                    <span class="selector-title">Prioridad rápida</span>
+                                </button>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <!-- Ficha de Resultado (Cols 8-12) -->
+                    <aside class="result-card" aria-live="polite" aria-atomic="true">
+                        <div class="result-header">
+                            <span class="mono-code" id="diagCode">#KL-DIAG-02</span>
+                            <span class="badge-ok">Estimación inmediata</span>
+                        </div>
+
+                        <hr class="divider" />
+
+                        <div class="result-body">
+                            <h3 class="result-title" id="diagTitle">Mantención física y térmica</h3>
+                            <p class="result-subtitle" id="diagSubtitle">Notebook · Limpieza interna y cambio de pasta
+                                térmica.</p>
+
+                            <div class="result-metrics">
+                                <div class="metric-box">
+                                    <span class="metric-label">Tiempo estimado</span>
+                                    <span class="metric-value" id="diagTime">24 - 48 hrs</span>
+                                </div>
+                                <div class="metric-box">
+                                    <span class="metric-label">Rango referencial</span>
+                                    <span class="metric-value" id="diagPrice">$25.000 - $35.000 CLP</span>
+                                </div>
+                            </div>
+
+                            <div class="result-checklist-wrap">
+                                <p class="checklist-heading">CHECKLIST DE REVISIÓN</p>
+                                <ul class="checklist" id="diagChecklist">
+                                    <li>Diagnóstico térmico inicial</li>
+                                    <li>Pasta térmica alto rendimiento</li>
+                                    <li>Respaldo preventivo sugerido</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <hr class="divider" />
+
+                        <div class="result-actions">
+                            <button type="button" class="btn btn-primary btn-block" id="openModalBtn">
+                                Solicitar Revisión
+                            </button>
+                            <button type="button" class="btn btn-secondary btn-block" id="copySummaryBtn">
+                                Copiar Resumen
+                            </button>
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="whatsapp-link"
+                                id="whatsappLink">
+                                Enviar resumen por WhatsApp
+                            </a>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section class="section" id="servicios">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">NUESTROS SERVICIOS</p>
+                    <h2 class="section-title">Soluciones integrales para hardware y software</h2>
+                    <p class="section-lead">
+                        Desde la optimización de equipos hasta el armado completo de PCs. Diagnóstico transparente y
+                        garantía en todas nuestras intervenciones.
+                    </p>
+                </div>
+
+                <div class="grid-12 cards-4-grid">
+                    <article class="service-card">
+                        <div class="icon-box" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="3" />
+                                <path
+                                    d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Optimización y diagnóstico</h3>
+                        <p class="card-desc">Equipo lento, arranque, limpieza de software y diagnóstico de salud de
+                            almacenamiento.</p>
+                        <span class="card-spec">OS · Arranque · Salud SSD</span>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="icon-box" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 12c-2-2.67-4-4-4-6a4 4 0 0 1 8 0c0 2-2 3.33-4 6z" />
+                                <path d="M12 12c2.67-2 4-4 6-4a4 4 0 0 1 0 8c-2 0-3.33-2-6-4z" />
+                                <path d="M12 12c2 2.67 4 4 4 6a4 4 0 0 1-8 0c0-2 2-3.33 4-6z" />
+                                <path d="M12 12c-2.67 2-4 4-6 4a4 4 0 0 1 0-8c2 0 3.33 2 6 4z" />
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Mantención física y térmica</h3>
+                        <p class="card-desc">Limpieza interna profunda, cambio de pasta térmica de alto rendimiento y
+                            control de temperatura.</p>
+                        <span class="card-spec">Limpieza · Pasta térmica · Temp.</span>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="icon-box" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="4" y="4" width="16" height="16" rx="2" />
+                                <rect x="9" y="9" width="6" height="6" />
+                                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Upgrade SSD / Memoria RAM</h3>
+                        <p class="card-desc">Evaluación de compatibilidad, instalación de componentes y clonación
+                            íntegra de sistema.</p>
+                        <span class="card-spec">NVMe · DDR4/DDR5 · Clonación</span>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="icon-box" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="5" y="2" width="14" height="20" rx="2" />
+                                <line x1="9" y1="6" x2="15" y2="6" />
+                                <line x1="9" y1="10" x2="15" y2="10" />
+                                <circle cx="12" cy="17" r="1" />
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Armado y configuración de PC</h3>
+                        <p class="card-desc">Ensamblaje limpio, gestión de cables, configuración de BIOS y pruebas de
+                            estrés térmico.</p>
+                        <span class="card-spec">Montaje · BIOS · Pruebas estrés</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESO -->
+        <section class="section" id="proceso">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">PROCESO DE ATENCIÓN</p>
+                    <h2 class="section-title">Cómo trabajamos tu equipo paso a paso</h2>
+                    <p class="section-lead">Flujo directo, sin sorpresas ni intervenciones sin confirmar.</p>
+                </div>
+
+                <div class="grid-12 cards-4-grid">
+                    <article class="process-card">
+                        <span class="step-badge">01</span>
+                        <h3 class="card-title">Recepción y diagnóstico</h3>
+                        <p class="card-desc">Evaluamos el estado real del equipo y detectamos la causa raíz.</p>
+                    </article>
+
+                    <article class="process-card">
+                        <span class="step-badge">02</span>
+                        <h3 class="card-title">Presupuesto transparente</h3>
+                        <p class="card-desc">Te informamos alcance, tiempos y costos antes de intervenir.</p>
+                    </article>
+
+                    <article class="process-card">
+                        <span class="step-badge">03</span>
+                        <h3 class="card-title">Ejecución y pruebas</h3>
+                        <p class="card-desc">Aplicamos el servicio o upgrade y validamos estabilidad y temperaturas.</p>
+                    </article>
+
+                    <article class="process-card">
+                        <span class="step-badge">04</span>
+                        <h3 class="card-title">Entrega con informe</h3>
+                        <p class="card-desc">Te entregamos el equipo listo con resumen de lo realizado y garantía.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQS (Centrado en columnas 3 a 10) -->
+        <section class="section" id="faq">
+            <div class="container">
+                <div class="faq-wrapper">
+                    <div class="faq-header">
+                        <p class="eyebrow">PREGUNTAS FRECUENTES</p>
+                        <h2 class="section-title">Resolvemos tus dudas antes de ingresar el equipo</h2>
+                    </div>
+
+                    <div class="faq-list" id="faqList">
+                        <details class="faq-item" open>
+                            <summary class="faq-question">
+                                <span>¿Debo respaldar mis archivos antes de llevar el equipo?</span>
+                                <span class="faq-icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq-answer">
+                                <p>Sí, siempre recomendamos respaldar información crítica antes de cualquier
+                                    intervención de sistema o cambio de unidad. Si necesitas apoyo con el respaldo
+                                    previo, indícalo al solicitar tu revisión.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary class="faq-question">
+                                <span>¿Cómo funciona la garantía en servicios y componentes?</span>
+                                <span class="faq-icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq-answer">
+                                <p>Todos nuestros servicios cuentan con garantía escrita de 90 días sobre la mano de
+                                    obra realizada. Los componentes nuevos (SSD, RAM o ventiladores) conservan su
+                                    garantía oficial de fabricante.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary class="faq-question">
+                                <span>¿Cuánto demora el diagnóstico inicial de un notebook o PC?</span>
+                                <span class="faq-icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq-answer">
+                                <p>El diagnóstico estándar toma entre 24 y 48 horas hábiles. Si seleccionas prioridad
+                                    rápida en el simulador, entregamos la evaluación durante el mismo día hábil.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary class="faq-question">
+                                <span>¿Hacen upgrades de SSD/RAM o armado completo de PC?</span>
+                                <span class="faq-icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq-answer">
+                                <p>Sí. Validamos compatibilidad exacta con tu placa o notebook antes de comprar
+                                    componentes, realizamos clonación de sistema operativo sin pérdida de programas y
+                                    armamos equipos desde cero con pruebas de estrés.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary class="faq-question">
+                                <span>¿Puedo enviar el resumen del simulador sin usar WhatsApp?</span>
+                                <span class="faq-icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq-answer">
+                                <p>Por supuesto. Puedes hacer clic en «Solicitar Revisión» para registrar tu orden
+                                    directamente en nuestro formulario web con folio inmediato, o usar «Copiar Resumen»
+                                    para enviarlo por correo.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand-block">
+                    <a href="#top" class="brand">
+                        <!-- <span class="brand-mark" aria-hidden="true"></span> -->
+                        <span class="brand-wordmark">KERNO LAB</span>
+                    </a>
+                    <p class="footer-tagline">Laboratorio de diagnóstico, mantención y optimización de hardware en
+                        Santiago.</p>
+                </div>
+
+                <ul class="footer-links">
+                    <li><a href="#simulador">Simulador</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#proceso">Proceso</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <hr class="divider" />
+
+            <div class="footer-bottom">
+                <p class="mono-code">© 2026 Kerno Lab · Todos los derechos reservados.</p>
+                <p class="mono-code">Atención con reserva · Garantía escrita</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE SOLICITUD Y CONFIRMACIÓN -->
+    <dialog class="modal" id="requestModal" aria-labelledby="modalTitle">
+        <div class="modal-card">
+            <!-- VISTA 1: FORMULARIO -->
+            <div id="modalFormView">
+                <div class="modal-header">
+                    <div>
+                        <h2 class="modal-title" id="modalTitle">Solicitar revisión técnica</h2>
+                        <p class="modal-subtitle">Completa tus datos para registrar la orden y recibir confirmación.</p>
+                    </div>
+                    <div class="modal-header-right">
+                        <span class="mono-code" id="modalDiagCode">#KL-DIAG-02</span>
+                        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Cerrar ventana">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round">
+                                <line x1="18" y1="6" x2="6" y2="18" />
+                                <line x1="6" y1="6" x2="18" y2="18" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <hr class="divider" />
+
+                <div class="modal-summary-block">
+                    <p class="modal-section-label">RESUMEN SIMULADO</p>
+                    <p class="modal-summary-text" id="modalSummaryText">Notebook · Mantención física y térmica · Uso
+                        estándar</p>
+                    <div class="result-metrics">
+                        <div class="metric-box">
+                            <span class="metric-label">Tiempo estimado</span>
+                            <span class="metric-value" id="modalTime">24 - 48 hrs</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-label">Rango referencial</span>
+                            <span class="metric-value" id="modalPrice">$25.000 - $35.000 CLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="requestForm" class="modal-form" novalidate>
+                    <p class="modal-section-label">DATOS DE CONTACTO Y EQUIPO</p>
+
+                    <div class="form-row-2">
+                        <div class="form-field" data-field="nombre">
+                            <label for="inputNombre" class="sr-only">Nombre completo</label>
+                            <input type="text" id="inputNombre" name="nombre" class="form-input"
+                                placeholder="Nombre completo" required />
+                            <p class="field-error" id="errorNombre" role="alert" hidden>
+                                <span class="error-icon" aria-hidden="true">!</span>
+                                <span>Ingresa tu nombre completo</span>
+                            </p>
+                        </div>
+
+                        <div class="form-field" data-field="correo">
+                            <label for="inputCorreo" class="sr-only">Correo electrónico</label>
+                            <input type="email" id="inputCorreo" name="correo" class="form-input"
+                                placeholder="Correo electrónico" required />
+                            <p class="field-error" id="errorCorreo" role="alert" hidden>
+                                <span class="error-icon" aria-hidden="true">!</span>
+                                <span>Ingresa un correo electrónico válido</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="form-field" data-field="telefono">
+                            <label for="inputTelefono" class="sr-only">Teléfono / Contacto</label>
+                            <input type="tel" id="inputTelefono" name="telefono" class="form-input"
+                                placeholder="Teléfono / Contacto (ej. +56 9 1234 5678)" required />
+                            <p class="field-error" id="errorTelefono" role="alert" hidden>
+                                <span class="error-icon" aria-hidden="true">!</span>
+                                <span>Ingresa un teléfono o contacto válido</span>
+                            </p>
+                        </div>
+
+                        <div class="form-field" data-field="modalidad">
+                            <label for="inputModalidad" class="sr-only">Modalidad preferida</label>
+                            <div class="select-wrapper">
+                                <select id="inputModalidad" name="modalidad" class="form-input form-select" required>
+                                    <option value="" selected disabled>Modalidad preferida</option>
+                                    <option value="Entrega en taller">Entrega en taller</option>
+                                    <option value="Retiro y entrega a domicilio">Retiro y entrega a domicilio</option>
+                                </select>
+                                <svg class="select-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9" />
+                                </svg>
+                            </div>
+                            <p class="field-error" id="errorModalidad" role="alert" hidden>
+                                <span class="error-icon" aria-hidden="true">!</span>
+                                <span>Selecciona una modalidad de atención</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="inputModelo" class="sr-only">Modelo de equipo (opcional)</label>
+                        <input type="text" id="inputModelo" name="modelo" class="form-input"
+                            placeholder="Modelo de equipo (opcional)" />
+                    </div>
+
+                    <div class="form-field">
+                        <label for="inputNotas" class="sr-only">Notas adicionales</label>
+                        <textarea id="inputNotas" name="notas" class="form-input form-textarea" rows="3"
+                            placeholder="Notas adicionales"></textarea>
+                    </div>
+
+                    <hr class="divider" />
+
+                    <div class="form-field" data-field="consentimiento">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="inputConsent" name="consentimiento" required />
+                            <span>Confirmo que entiendo que el valor final se valida tras revisar el equipo y que
+                                respaldaré o consultaré respaldo de datos críticos.</span>
+                        </label>
+                        <p class="field-error" id="errorConsent" role="alert" hidden>
+                            <span class="error-icon" aria-hidden="true">!</span>
+                            <span>Debes confirmar este punto para continuar</span>
+                        </p>
+                    </div>
+
+                    <div class="modal-footer-row">
+                        <button type="button" class="btn btn-secondary" id="cancelModalBtn">Cancelar</button>
+                        <button type="submit" class="btn btn-primary">Enviar solicitud</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- VISTA 2: CONFIRMACIÓN -->
+            <div id="modalConfirmView" hidden>
+                <div class="modal-header">
+                    <div>
+                        <h2 class="modal-title">Solicitud registrada</h2>
+                        <p class="modal-subtitle">Recibimos tus datos para coordinar la revisión del equipo.</p>
+                    </div>
+                    <button type="button" class="modal-close" id="closeConfirmBtn" aria-label="Cerrar confirmación">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round">
+                            <line x1="18" y1="6" x2="6" y2="18" />
+                            <line x1="6" y1="6" x2="18" y2="18" />
+                        </svg>
+                    </button>
+                </div>
+
+                <hr class="divider" />
+
+                <div class="confirm-banner">
+                    <span class="confirm-banner-left">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="9 12 11 14 15 10" />
+                        </svg>
+                        <span>ORDEN REGISTRADA</span>
+                    </span>
+                    <span class="mono-code" id="confirmOrderCode">#KL-2026-084</span>
+                </div>
+
+                <p class="modal-subtitle">Te enviamos un resumen a tu correo o medio de contacto indicado.</p>
+
+                <div class="confirm-details">
+                    <p class="modal-section-label">DETALLE DE LA SOLICITUD</p>
+
+                    <div class="result-metrics">
+                        <div class="metric-box">
+                            <span class="metric-label">Equipo</span>
+                            <span class="metric-value" id="confirmEquipo">Notebook</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-label">Modalidad</span>
+                            <span class="metric-value" id="confirmModalidad">Taller / Retiro</span>
+                        </div>
+                    </div>
+
+                    <div class="metric-box">
+                        <span class="metric-label">Servicio</span>
+                        <span class="metric-value" id="confirmServicio">Mantención física y térmica · Uso
+                            estándar</span>
+                    </div>
+
+                    <div class="result-metrics">
+                        <div class="metric-box">
+                            <span class="metric-label">Tiempo estimado</span>
+                            <span class="metric-value" id="confirmTime">24 - 48 hrs</span>
+                        </div>
+                        <div class="metric-box">
+                            <span class="metric-label">Rango referencial</span>
+                            <span class="metric-value" id="confirmPrice">$25.000 - $35.000 CLP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="modal-subtitle">Nos pondremos en contacto a la brevedad.</p>
+
+                <div class="modal-footer-row">
+                    <button type="button" class="btn btn-secondary" id="copyReceiptBtn">Copiar comprobante</button>
+                    <button type="button" class="btn btn-primary" id="doneModalBtn">Listo</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

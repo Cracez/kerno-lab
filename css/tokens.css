@@ -1,0 +1,59 @@
+:root {
+  /* Superficies y Fondos */
+  --bg-surface: #E5E9F0;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F1F5F9;
+  --bg-header: rgba(229, 233, 240, 0.88);
+  --backdrop-modal: rgba(15, 23, 42, 0.55);
+
+  /* Textos */
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+
+  /* Acentos e Interacción */
+  --accent-primary: #1D4ED8;
+  --accent-hover: #1E40AF;
+  --accent-soft: rgba(29, 78, 216, 0.07);
+  --accent-ring: rgba(29, 78, 216, 0.25);
+
+  /* Estados */
+  --status-ok-bg: #DCFCE7;
+  --status-ok-text: #15803D;
+  --status-error: #DC2626;
+  --status-error-ring: rgba(220, 38, 38, 0.16);
+
+  /* Bordes */
+  --border-default: #CBD5E1;
+  --border-subtle: #E2E8F0;
+  --border-active: #1D4ED8;
+
+  /* Tipografía */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Escala Tipográfica */
+  --fs-h1: clamp(2.125rem, 3.6vw, 3rem);     /* 34px -> 48px */
+  --fs-h2: clamp(1.625rem, 2.5vw, 2.125rem); /* 26px -> 34px */
+  --fs-h3: 1.25rem;                          /* 20px */
+  --fs-body: 1rem;                           /* 16px */
+  --fs-sm: 0.875rem;                         /* 14px */
+  --fs-xs: 0.75rem;                          /* 12px */
+
+  /* Layout y Espaciado */
+  --container-max: 1200px;
+  --gutter: 24px;
+  --section-py: 88px;
+
+  /* Radios y Sombras */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-modal: 0 24px 48px -12px rgba(15, 23, 42, 0.28);
+
+  /* Transiciones */
+  --transition-fast: 160ms ease;
+}
